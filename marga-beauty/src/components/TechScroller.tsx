@@ -3,6 +3,7 @@
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useEffect, useRef, useState } from "react";
+import { bookingWhatsappUrl } from "@/config/business";
 import { content } from "@/content";
 import { prefersReducedMotion } from "./Experience";
 import { ArrowUpRightIcon } from "./Icons";
@@ -83,7 +84,9 @@ export function TechScroller() {
             {t.cards.map((card, i) => (
               <a
                 key={card.title}
-                href="#agendar"
+                href={bookingWhatsappUrl(card.title)}
+                target="_blank"
+                rel="noopener noreferrer"
                 className={`tech__card${active === i ? " is-active" : ""}`}
                 onMouseEnter={() => activate(i)}
                 onFocus={() => activate(i)}

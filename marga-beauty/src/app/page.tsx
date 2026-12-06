@@ -1,5 +1,4 @@
 import { BenefitsBlur } from "@/components/BenefitsBlur";
-import { BookingModal } from "@/components/booking/BookingModal";
 import { Experience } from "@/components/Experience";
 import { Faq } from "@/components/Faq";
 import { Footer } from "@/components/Footer";
@@ -24,7 +23,6 @@ export default function Home() {
         <Faq />
       </main>
       <Footer />
-      <BookingModal />
     </Experience>
   );
 }

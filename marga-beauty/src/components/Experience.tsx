@@ -4,6 +4,7 @@ import Lenis from "lenis";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
+import { bookingWhatsappUrl } from "@/config/business";
 import { createScrollSnap } from "./scrollSnap";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -111,7 +112,7 @@ export function Experience({ children }: { children: React.ReactNode }) {
   }, []);
   const closeBooking = useCallback(() => setBooking((b) => ({ ...b, open: false })), []);
 
-  // Links "#agendar" abrem o modal; "#secao" usam a rolagem suave.
+  // Links "#agendar" que sobrarem abrem o WhatsApp; "#secao" usam a rolagem suave.
   useEffect(() => {
     const onClick = (event: MouseEvent) => {
       if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey) return;
@@ -120,7 +121,7 @@ export function Experience({ children }: { children: React.ReactNode }) {
       const hash = link.getAttribute("href")!;
       if (hash === "#agendar") {
         event.preventDefault();
-        openBooking(link.dataset.bookService);
+        window.open(bookingWhatsappUrl(), "_blank", "noopener,noreferrer");
         return;
       }
       const target = hash === "#" || hash === "#top" ? document.body : document.querySelector<HTMLElement>(hash);

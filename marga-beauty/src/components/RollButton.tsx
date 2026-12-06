@@ -1,12 +1,14 @@
 "use client";
 
+import { bookingWhatsappUrl } from "@/config/business";
+
 /**
  * Botão em pílula da referência: o ponto cresce até preencher o botão e as
  * letras rolam para cima, uma de cada vez.
  */
 export function RollButton({
   label,
-  href = "#agendar",
+  href,
   onClick,
   className = "",
   bookService,
@@ -50,8 +52,16 @@ export function RollButton({
       </button>
     );
   }
+  // Sem href, o botão é de agendamento: abre o WhatsApp do salão em outra aba.
+  const url = href ?? bookingWhatsappUrl(bookService);
+  const external = /^https?:/.test(url);
   return (
-    <a href={href} className={`roll-btn ${className}`} onClick={onClick} data-book-service={bookService}>
+    <a
+      href={url}
+      className={`roll-btn ${className}`}
+      onClick={onClick}
+      {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+    >
       {inner}
     </a>
   );
