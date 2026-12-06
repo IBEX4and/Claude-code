@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import { bookingWhatsappUrl } from "@/config/business";
 import { content } from "@/content";
 import { areas, type TreatmentArea } from "@/content/treatments";
 import { useExperience } from "./Experience";
@@ -123,7 +124,13 @@ export function Treatments() {
                         <h5>{item.name}</h5>
                         {item.description && <p>{item.description}</p>}
                       </div>
-                      <a href="#agendar" data-book-service={item.id} className="treat__book" aria-label={t.bookAria(item.name)}>
+                      <a
+                        href={bookingWhatsappUrl(item.name)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="treat__book"
+                        aria-label={t.bookAria(item.name)}
+                      >
                         {t.book}
                       </a>
                     </li>

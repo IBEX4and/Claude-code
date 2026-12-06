@@ -39,6 +39,21 @@ export function whatsappUrl(message?: string) {
   return `https://wa.me/${business.whatsapp}${message ? `?text=${encodeURIComponent(message)}` : ""}`;
 }
 
+/**
+ * Mensagem pronta (em italiano, a cliente fala italiano) para quem clica em "Prenota".
+ * Quando o clique vem de um tratamento específico, o nome dele vai junto.
+ */
+export function bookingWhatsappMessage(service?: string) {
+  return service
+    ? `Ciao, vorrei fissare un appuntamento per ${service}.`
+    : "Ciao, vorrei fissare un appuntamento.";
+}
+
+/** Link do WhatsApp usado por todos os botões de agendamento do site. */
+export function bookingWhatsappUrl(service?: string) {
+  return whatsappUrl(bookingWhatsappMessage(service));
+}
+
 /** Link para abrir o endereço no Google Maps. */
 export function mapsUrl() {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${business.name}, ${fullAddress()}`)}`;
