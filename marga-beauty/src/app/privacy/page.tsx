@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { content } from "@/content";
+import { brandName } from "@/config/site";
 
 const t = content.privacy;
 
-export const metadata: Metadata = { title: `${t.title} — Marga Beauty`, robots: { index: false } };
+export const metadata: Metadata = { title: `${t.title} — ${brandName}`, alternates: { canonical: "/privacy" }, robots: { index: false } };
 
 export default function PrivacyPage() {
   return (
