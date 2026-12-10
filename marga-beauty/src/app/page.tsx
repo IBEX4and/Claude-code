@@ -1,12 +1,10 @@
 import { BenefitsBlur } from "@/components/BenefitsBlur";
 import { Experience } from "@/components/Experience";
-import { Faq } from "@/components/Faq";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
 import { Treatments } from "@/components/Treatments";
 import { Specialties } from "@/components/Specialties";
-import { Steps } from "@/components/Steps";
 import { WhyUs } from "@/components/WhyUs";
 
 export default function Home() {
@@ -19,8 +17,6 @@ export default function Home() {
         <WhyUs />
         <Specialties />
         <BenefitsBlur />
-        <Steps />
-        <Faq />
       </main>
       <Footer />
     </Experience>

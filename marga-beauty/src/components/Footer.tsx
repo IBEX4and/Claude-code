@@ -45,7 +45,11 @@ export function Footer() {
       <div className="footer__inner">
         <div ref={card} className="footer__card">
           <div className="footer__top">
-            <Logo className="footer__logo" />
+            <div className="footer__brand">
+              <Logo className="footer__logo" />
+              <p className="footer__tagline">{t.tagline}</p>
+              <p className="footer__certified">{t.certified}</p>
+            </div>
             <div className="footer__cta">
               <p>{t.cta}</p>
               <RollButton label={t.book} />
@@ -112,9 +116,12 @@ export function Footer() {
             {t.rights(new Date().getFullYear())}
             {business.vatNumber && ` · ${t.vat} ${business.vatNumber}`}
           </p>
-          <a href="/privacy" className="under-multi-parent">
-            <span className="under-multi">{t.privacy}</span>
-          </a>
+          <div className="footer__legal-links">
+            <a href="/privacy" className="under-multi-parent">
+              <span className="under-multi">{t.privacy}</span>
+            </a>
+            <span className="footer__credit">{t.credit}</span>
+          </div>
         </div>
       </div>
     </footer>

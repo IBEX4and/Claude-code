@@ -10,7 +10,7 @@ export type WeeklyHours = Record<1 | 2 | 3 | 4 | 5 | 6 | 7, TimeRange[]>;
 
 export const business = {
   name: "Marga Beauty",
-  address: "Via Quattro Novembre, 93",
+  address: "Via IV Novembre, 93",
   postalCode: "21040",
   city: "Uboldo",
   /** Sigla da província (Varese). */
@@ -26,7 +26,7 @@ export const business = {
   vatNumber: "",
 };
 
-/** Endereço completo no formato italiano: "Via Quattro Novembre, 93, 21040 Uboldo (VA), Italia". */
+/** Endereço completo no formato italiano: "Via IV Novembre, 93, 21040 Uboldo (VA), Italia". */
 export function fullAddress() {
   const { address, postalCode, city, province, country } = business;
   const locality = [postalCode, city].filter(Boolean).join(" ") + (province ? ` (${province})` : "");

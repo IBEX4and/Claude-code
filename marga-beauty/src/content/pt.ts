@@ -22,7 +22,7 @@ export const pt: SiteContent = {
   /** Cartazes provisórios (até chegarem as fotos de cada área). */
   visuals: {
     placeholder: "Foto provisória",
-    labels: { rosto: "Rosto", corpo: "Corpo", drenagem: "Drenagem Linfática", podologia: "Mãos e pés", marga: "Marga", margaDivisa: "Marga", margaCamicia: "Marga", margaAbito: "Marga" },
+    labels: { rosto: "Rosto", corpo: "Corpo", drenagem: "Drenagem Linfática", podologia: "Mãos e pés", marga: "Marga", margaDivisa: "Marga", margaCamicia: "Marga", margaAbito: "Marga", margaHero: "Marga" },
   },
 
   hero: {
@@ -74,7 +74,7 @@ export const pt: SiteContent = {
   specialties: {
     title: ["Nossas", "Especialidades"],
     items: [
-      { title: "Cera Brasileira", meta: "Depilação de rosto e corpo", image: "margaAbito" },
+      { title: "Cera Brasileira", meta: "Depilação de rosto e corpo", image: "margaHero" },
       { title: "Miracle Face", meta: "Massagem facial método Renata França", image: "margaCamicia" },
       { title: "Drenagem Linfática", meta: "Manobras drenantes para corpo e pernas", image: "margaDivisa" },
       { title: "Mãos e Pés", meta: "Manicure, pedicure e cuidado das unhas", image: "marga" },
@@ -156,6 +156,9 @@ export const pt: SiteContent = {
     whatsappMessage: "Olá, Marga! Vi o site e gostaria de mais informações.",
     whatsappAria: (phone: string) => `Conversar no WhatsApp: ${phone}`,
     mapsAria: (address: string) => `Ver no Google Maps: ${address}`,
+    tagline: "Centro especializado em estética avançada, com equipamentos e produtos de última tecnologia",
+    certified: "Certificada Germaine de Capuccini",
+    credit: "Site desenvolvido por Duoframe Studios",
     map: {
       title: (name: string) => `Mapa: ${name}`,
       load: "Mostrar o mapa",

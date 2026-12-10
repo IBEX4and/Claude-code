@@ -20,6 +20,8 @@ export const visuals = {
   margaDivisa: { src: "/images/marga-divisa.webp", cutout: true, tone: "tortora" },
   margaCamicia: { src: "/images/marga-camicia.webp", cutout: true, tone: "petrol" },
   margaAbito: { src: "/images/marga-abito.webp", cutout: true, tone: "nude" },
+  /** Mesma foto da entrada do site (hero). */
+  margaHero: { src: "/images/marga-hero.webp", cutout: true, tone: "nude" },
 } satisfies Record<string, VisualSpec>;
 
 export type VisualKey = keyof typeof visuals;
