@@ -20,23 +20,16 @@ function openingHours() {
   });
 }
 
-/** Categorie e trattamenti, senza ripetere quelli presenti in Donna e Uomo. */
+/**
+ * Categorie di trattamenti (le stesse schede visibili sul sito, senza ripetere
+ * quelle presenti sia in Donna che in Uomo).
+ */
 function catalog() {
-  const categories = new Map<string, Set<string>>();
-  for (const area of areas)
-    for (const c of area.categories) {
-      const names = categories.get(c.name) ?? new Set<string>();
-      for (const g of c.groups) for (const item of g.items) names.add(item.name);
-      categories.set(c.name, names);
-    }
+  const names = [...new Set(areas.flatMap((a) => a.categories.map((c) => c.name)))];
   return {
     "@type": "OfferCatalog",
     name: content.treatments.title,
-    itemListElement: [...categories].map(([name, items]) => ({
-      "@type": "OfferCatalog",
-      name,
-      itemListElement: [...items].map((item) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: item } })),
-    })),
+    itemListElement: names.map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
   };
 }
 

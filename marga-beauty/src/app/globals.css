@@ -3170,10 +3170,6 @@ button {
   animation: treat-in 0.6s var(--ease);
 }
 
-.treat__panel[hidden] {
-  display: none !important;
-}
-
 @keyframes treat-in {
   from {
     opacity: 0;
