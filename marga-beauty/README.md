@@ -203,7 +203,7 @@ redireciona para lá).
 
 ## Pendências com a cliente
 
-- [x] Endereço (Via Quattro Novembre, 93, 21040 Uboldo, VA) e WhatsApp
+- [x] Endereço (Via IV Novembre, 93, 21040 Uboldo, VA) e WhatsApp
       (+39 352 280 2247), e-mail info@margabeauty.com, Instagram @margabeauty_official — `src/config/business.ts`
 - [ ] E-mail de contato e **Partita IVA** (obrigatória no site de empresas na
       Itália) — `src/config/business.ts`
