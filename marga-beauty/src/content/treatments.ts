@@ -129,7 +129,7 @@ export const areas: TreatmentArea[] = [
             items: [
               {
                 id: "donna-massaggio-linfodrenante",
-                name: "Massaggio linfodrenante",
+                name: "Massaggio linfodrenante metodo:",
                 description:
                   "Una tecnica brasiliana esclusiva, sviluppata da Renata França, caratterizzata da manualità specifiche, pressioni decise e un ritmo sostenuto.",
               },

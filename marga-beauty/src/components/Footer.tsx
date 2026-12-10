@@ -9,6 +9,7 @@ import { groupWeeklyHours } from "@/lib/hours";
 import { isCompactLayout, prefersReducedMotion } from "./Experience";
 import { InstagramIcon, WhatsAppIcon } from "./Icons";
 import { Logo } from "./Logo";
+import { MapEmbed } from "./MapEmbed";
 import { RollButton } from "./RollButton";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -93,6 +94,7 @@ export function Footer() {
                 ))}
               </ul>
             </div>
+            <MapEmbed />
             <ul className="footer__socials">
               {socials.map((s) => (
                 <li key={s.label}>

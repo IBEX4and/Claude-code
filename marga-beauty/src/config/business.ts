@@ -44,8 +44,10 @@ export function whatsappUrl(message?: string) {
  * Quando o clique vem de um tratamento específico, o nome dele vai junto.
  */
 export function bookingWhatsappMessage(service?: string) {
-  return service
-    ? `Ciao, vorrei fissare un appuntamento per ${service}.`
+  // Tira os dois-pontos do fim do nome (ex.: "Massaggio linfodrenante metodo:").
+  const name = service?.replace(/:\s*$/, "");
+  return name
+    ? `Ciao, vorrei fissare un appuntamento per ${name}.`
     : "Ciao, vorrei fissare un appuntamento.";
 }
 
@@ -57,6 +59,11 @@ export function bookingWhatsappUrl(service?: string) {
 /** Link para abrir o endereço no Google Maps. */
 export function mapsUrl() {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${business.name}, ${fullAddress()}`)}`;
+}
+
+/** Endereço do mapa incorporado (Google Maps, sem chave de API). */
+export function mapsEmbedUrl() {
+  return `https://www.google.com/maps?q=${encodeURIComponent(`${business.name}, ${fullAddress()}`)}&output=embed`;
 }
 
 export const bookingRules = {

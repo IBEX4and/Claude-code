@@ -156,6 +156,11 @@ export const pt: SiteContent = {
     whatsappMessage: "Olá, Marga! Vi o site e gostaria de mais informações.",
     whatsappAria: (phone: string) => `Conversar no WhatsApp: ${phone}`,
     mapsAria: (address: string) => `Ver no Google Maps: ${address}`,
+    map: {
+      title: (name: string) => `Mapa: ${name}`,
+      load: "Mostrar o mapa",
+      note: "Ao carregar o mapa, o Google Maps pode gravar cookies próprios.",
+    },
   },
 
   booking: {
@@ -267,6 +272,12 @@ export const pt: SiteContent = {
         title: "Por quanto tempo",
         body: [
           "Mantemos os dados pelo tempo necessário para o atendimento e pelas obrigações legais e fiscais aplicáveis.",
+        ],
+      },
+      {
+        title: "Mapa do Google",
+        body: [
+          "O mapa do rodapé só carrega se você clicar em «Mostrar o mapa». Nesse momento o seu navegador se conecta ao Google Maps, que pode coletar dados técnicos (como o endereço IP) e gravar cookies próprios conforme a política do Google.",
         ],
       },
       {
