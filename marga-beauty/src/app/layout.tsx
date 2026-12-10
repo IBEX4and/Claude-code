@@ -3,6 +3,7 @@ import { Host_Grotesk } from "next/font/google";
 import "lenis/dist/lenis.css";
 import "./globals.css";
 import { content } from "@/content";
+import { siteUrl } from "@/config/site";
 
 const sans = Host_Grotesk({
   subsets: ["latin"],
@@ -12,12 +13,7 @@ const sans = Host_Grotesk({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ??
-      (process.env.VERCEL_PROJECT_PRODUCTION_URL
-        ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-        : "http://localhost:3000"),
-  ),
+  metadataBase: new URL(siteUrl),
   title: content.meta.title,
   description: content.meta.description,
   openGraph: {

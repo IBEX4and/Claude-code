@@ -87,7 +87,7 @@ export function Treatments() {
                 role="tab"
                 id={`tab-${c.id}`}
                 aria-selected={c.id === category.id}
-                aria-controls="treat-panel"
+                aria-controls={`panel-${c.id}`}
                 tabIndex={c.id === category.id ? 0 : -1}
                 className="treat__tab"
                 onClick={() => chooseCategory(i)}
@@ -99,59 +99,71 @@ export function Treatments() {
           </div>
         </div>
 
-        <div
-          ref={panel}
-          key={category.id}
-          id="treat-panel"
-          role="tabpanel"
-          aria-labelledby={`tab-${category.id}`}
-          className="treat__panel"
-        >
-          <div className="treat__content">
-            <div className="treat__panel-head">
-              <p className="treat__eyebrow">{area.name}</p>
-              <h3>{category.name}</h3>
-              {category.intro && <p className="treat__intro">{category.intro}</p>}
-            </div>
+        {/*
+          Tutti i pannelli (Donna e Uomo, ogni categoria) sono già nell'HTML, così
+          Google e gli assistenti IA leggono l'elenco completo dei trattamenti.
+          Si vede solo quello scelto; gli altri restano nascosti con `hidden`.
+        */}
+        {areas.flatMap((a) =>
+          a.categories.map((c) => {
+            const active = a.id === area.id && c.id === category.id;
+            return (
+              <div
+                ref={active ? panel : undefined}
+                key={c.id}
+                id={`panel-${c.id}`}
+                role="tabpanel"
+                aria-labelledby={`tab-${c.id}`}
+                className="treat__panel"
+                hidden={!active}
+              >
+                <div className="treat__content">
+                  <div className="treat__panel-head">
+                    <p className="treat__eyebrow">{a.name}</p>
+                    <h3>{c.name}</h3>
+                    {c.intro && <p className="treat__intro">{c.intro}</p>}
+                  </div>
 
-            {category.groups.map((group, g) => (
-              <div key={g} className="treat__group">
-                {group.title && <h4 className="treat__group-title">{group.title}</h4>}
-                <ul>
-                  {group.items.map((item) => (
-                    <li key={item.id} className={`treat__item${item.description ? "" : " treat__item--short"}`}>
-                      <div>
-                        <h5>{item.name}</h5>
-                        {item.description && <p>{item.description}</p>}
-                      </div>
-                      <a
-                        href={bookingWhatsappUrl(item.name)}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="treat__book"
-                        aria-label={t.bookAria(item.name)}
-                      >
-                        {t.book}
-                      </a>
-                    </li>
+                  {c.groups.map((group, g) => (
+                    <div key={g} className="treat__group">
+                      {group.title && <h4 className="treat__group-title">{group.title}</h4>}
+                      <ul>
+                        {group.items.map((item) => (
+                          <li key={item.id} className={`treat__item${item.description ? "" : " treat__item--short"}`}>
+                            <div>
+                              <h5>{item.name}</h5>
+                              {item.description && <p>{item.description}</p>}
+                            </div>
+                            <a
+                              href={bookingWhatsappUrl(item.name)}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="treat__book"
+                              aria-label={t.bookAria(item.name)}
+                            >
+                              {t.book}
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
                   ))}
-                </ul>
-              </div>
-            ))}
 
-            {category.notes.length > 0 && (
-              <div className="treat__notes">
-                {category.notes.map((note) => (
-                  <p key={note}>{note}</p>
-                ))}
+                  {c.notes.length > 0 && (
+                    <div className="treat__notes">
+                      {c.notes.map((note) => (
+                        <p key={note}>{note}</p>
+                      ))}
+                    </div>
+                  )}
+                </div>
+                <div className="treat__visual">
+                  <Visual id={c.image} />
+                </div>
               </div>
-            )}
-
-          </div>
-          <div className="treat__visual">
-            <Visual id={category.image} />
-          </div>
-        </div>
+            );
+          }),
+        )}
       </div>
       <div className="treat__glow" aria-hidden="true">
         <div />

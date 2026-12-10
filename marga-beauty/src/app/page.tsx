@@ -8,6 +8,10 @@ import { Treatments } from "@/components/Treatments";
 import { Specialties } from "@/components/Specialties";
 import { Steps } from "@/components/Steps";
 import { WhyUs } from "@/components/WhyUs";
+import { StructuredData } from "@/components/StructuredData";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
   return (
@@ -23,6 +27,7 @@ export default function Home() {
         <Faq />
       </main>
       <Footer />
+      <StructuredData />
     </Experience>
   );
 }
