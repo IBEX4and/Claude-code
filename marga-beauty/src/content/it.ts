@@ -19,7 +19,7 @@ export const it = {
 
   visuals: {
     placeholder: "Foto provvisoria",
-    labels: { rosto: "Viso", corpo: "Corpo", drenagem: "Linfodrenaggio", podologia: "Mani e piedi", marga: "Marga", margaDivisa: "Marga", margaCamicia: "Marga", margaAbito: "Marga" },
+    labels: { rosto: "Viso", corpo: "Corpo", drenagem: "Linfodrenaggio", podologia: "Mani e piedi", marga: "Marga", margaDivisa: "Marga", margaCamicia: "Marga", margaAbito: "Marga", margaHero: "Marga" },
   },
 
   hero: {
@@ -75,7 +75,7 @@ export const it = {
   specialties: {
     title: ["Le Nostre", "Specialità"],
     items: [
-      { title: "Cera Brasiliana", meta: "Epilazione mirata viso e corpo", image: "margaAbito" },
+      { title: "Cera Brasiliana", meta: "Epilazione mirata viso e corpo", image: "margaHero" },
       { title: "Miracle Face", meta: "Massaggio viso metodo Renata França", image: "margaCamicia" },
       { title: "Linfodrenaggio", meta: "Manualità drenanti per corpo e gambe", image: "margaDivisa" },
       { title: "Mani e Piedi", meta: "Manicure, pedicure e cura delle unghie", image: "marga" },
@@ -171,6 +171,14 @@ export const it = {
     whatsappMessage: "Ciao Marga! Ho visto il sito e vorrei qualche informazione.",
     whatsappAria: (phone: string) => `Scrivi su WhatsApp: ${phone}`,
     mapsAria: (address: string) => `Apri in Google Maps: ${address}`,
+    tagline: "Centro specializzato nell'estetica avanzata, con macchinari e prodotti di ultima tecnologia",
+    certified: "Certificata Germaine de Capuccini",
+    credit: "Sito realizzato da Duoframe Studios",
+    map: {
+      title: (name: string) => `Mappa: ${name}`,
+      load: "Mostra la mappa",
+      note: "Caricando la mappa, Google Maps può impostare i propri cookie.",
+    },
   },
 
   booking: {
@@ -282,6 +290,12 @@ export const it = {
         title: "Per quanto tempo",
         body: [
           "Conserviamo i dati per il tempo necessario a fornire il servizio e per adempiere agli obblighi di legge e fiscali applicabili.",
+        ],
+      },
+      {
+        title: "Mappa di Google",
+        body: [
+          "La mappa nel piè di pagina viene caricata solo se clicchi su «Mostra la mappa». In quel momento il tuo browser si collega a Google Maps, che può raccogliere dati tecnici (come l'indirizzo IP) e impostare i propri cookie secondo l'informativa di Google.",
         ],
       },
       {

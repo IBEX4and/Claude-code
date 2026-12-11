@@ -114,39 +114,19 @@ export function Treatments() {
               {category.intro && <p className="treat__intro">{category.intro}</p>}
             </div>
 
-            {category.groups.map((group, g) => (
-              <div key={g} className="treat__group">
-                {group.title && <h4 className="treat__group-title">{group.title}</h4>}
-                <ul>
-                  {group.items.map((item) => (
-                    <li key={item.id} className={`treat__item${item.description ? "" : " treat__item--short"}`}>
-                      <div>
-                        <h5>{item.name}</h5>
-                        {item.description && <p>{item.description}</p>}
-                      </div>
-                      <a
-                        href={bookingWhatsappUrl(item.name)}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="treat__book"
-                        aria-label={t.bookAria(item.name)}
-                      >
-                        {t.book}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-
-            {category.notes.length > 0 && (
-              <div className="treat__notes">
-                {category.notes.map((note) => (
-                  <p key={note}>{note}</p>
-                ))}
-              </div>
-            )}
-
+            {/*
+              Lista dei singoli servizi nascosta (richiesta di Gustavo, 10/12): resta in
+              `treatments.ts`, ma il pannello mostra solo categoria, testo e Prenota.
+            */}
+            <a
+              href={bookingWhatsappUrl(category.name)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="treat__book treat__book--category"
+              aria-label={t.bookAria(category.name)}
+            >
+              {t.book}
+            </a>
           </div>
           <div className="treat__visual">
             <Visual id={category.image} />
