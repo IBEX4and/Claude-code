@@ -19,7 +19,7 @@ export const it = {
 
   visuals: {
     placeholder: "Foto provvisoria",
-    labels: { rosto: "Viso", corpo: "Corpo", drenagem: "Linfodrenaggio", podologia: "Mani e piedi", marga: "Marga", margaDivisa: "Marga", margaCamicia: "Marga", margaAbito: "Marga", margaHero: "Marga" },
+    labels: { rosto: "Viso", corpo: "Corpo", drenagem: "Linfodrenaggio", podologia: "Mani e piedi", margaDivisa: "Marga", margaCamicia: "Marga", margaAbito: "Marga", margaHero: "Marga" },
   },
 
   hero: {
@@ -75,10 +75,10 @@ export const it = {
   specialties: {
     title: ["Le Nostre", "Specialità"],
     items: [
-      { title: "Cera Brasiliana", meta: "Epilazione mirata viso e corpo", image: "margaHero" },
-      { title: "Miracle Face", meta: "Massaggio viso metodo Renata França", image: "margaCamicia" },
-      { title: "Linfodrenaggio", meta: "Manualità drenanti per corpo e gambe", image: "margaDivisa" },
-      { title: "Mani e Piedi", meta: "Manicure, pedicure e cura delle unghie", image: "marga" },
+      { title: "Cera Brasiliana", meta: "Epilazione mirata viso e corpo" },
+      { title: "Miracle Face", meta: "Massaggio viso metodo Renata França" },
+      { title: "Linfodrenaggio", meta: "Manualità drenanti per corpo e gambe" },
+      { title: "Mani e Piedi", meta: "Manicure, pedicure e cura delle unghie" },
     ],
   },
 

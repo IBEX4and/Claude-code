@@ -6,7 +6,6 @@ import { content } from "@/content";
 import { areas, type TreatmentArea } from "@/content/treatments";
 import { useExperience } from "./Experience";
 import { TextReveal } from "./TextReveal";
-import { Visual } from "./Visual";
 
 type AreaId = TreatmentArea["id"];
 
@@ -127,9 +126,6 @@ export function Treatments() {
             >
               {t.book}
             </a>
-          </div>
-          <div className="treat__visual">
-            <Visual id={category.image} />
           </div>
         </div>
       </div>
