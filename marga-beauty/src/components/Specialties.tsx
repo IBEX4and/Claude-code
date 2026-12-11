@@ -26,6 +26,8 @@ export function Specialties() {
   }, []);
 
   const show = useCallback((i: number) => {
+    // Linha sem foto (ex.: Mani e Piedi, até chegar uma foto real): o quadro some.
+    gsap.to(container.current, { opacity: items[i]?.image ? 1 : 0, duration: prefersReducedMotion() ? 0 : 0.3, ease: "power2.out" });
     const row = rows.current[i];
     const box = frame.current;
     const reduced = prefersReducedMotion();
@@ -49,7 +51,7 @@ export function Specialties() {
         gsap.to(img, { scale: 1.05, duration: 0.45, ease: "power2.out" });
       }
     }
-  }, []);
+  }, [items]);
 
   const hitTest = useCallback(
     (x: number, y: number) => {
@@ -117,7 +119,7 @@ export function Specialties() {
           <div ref={frame} className="specialties__frame">
             {items.map((item, i) => (
               <div key={item.title} ref={(el) => void (images.current[i] = el)} className="specialties__img">
-                <Visual id={item.image as VisualKey} />
+                {item.image && <Visual id={item.image as VisualKey} />}
               </div>
             ))}
           </div>

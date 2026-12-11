@@ -991,6 +991,13 @@ button {
   border-radius: 0.5rem;
 }
 
+/* Fotos de corpo inteiro no cartão largo: enquadra do quadril para cima. */
+.specialties__img .visual--bust .visual__cutout {
+  top: 6%;
+  bottom: auto;
+  height: 250%;
+}
+
 /* ---------- Benefícios em 3D ---------- */
 
 .benefits {

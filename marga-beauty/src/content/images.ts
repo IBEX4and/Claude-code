@@ -8,6 +8,8 @@ export type VisualSpec = {
   src?: string;
   /** Foto recortada (fundo transparente) sobre o degradê da marca. */
   cutout?: boolean;
+  /** Foto de corpo inteiro: nos cartões largos, enquadra do quadril para cima. */
+  bust?: boolean;
   tone: "nude" | "bronze" | "petrol" | "tortora";
 };
 
@@ -16,9 +18,8 @@ export const visuals = {
   corpo: { tone: "bronze" },
   drenagem: { tone: "petrol" },
   podologia: { tone: "tortora" },
-  marga: { src: "/images/marga-blazer.webp", cutout: true, tone: "bronze" },
-  margaDivisa: { src: "/images/marga-divisa.webp", cutout: true, tone: "tortora" },
-  margaCamicia: { src: "/images/marga-camicia.webp", cutout: true, tone: "petrol" },
+  margaDivisa: { src: "/images/marga-divisa.webp", cutout: true, bust: true, tone: "tortora" },
+  margaCamicia: { src: "/images/marga-camicia.webp", cutout: true, bust: true, tone: "petrol" },
   margaAbito: { src: "/images/marga-abito.webp", cutout: true, tone: "nude" },
   /** Mesma foto da entrada do site (hero). */
   margaHero: { src: "/images/marga-hero.webp", cutout: true, tone: "nude" },
@@ -30,6 +31,7 @@ export const hero = { src: "/images/marga-hero.webp", fallback: "/images/marga-h
 
 /** Mosaico que aparece atrás do hero quando ele encolhe (duas colunas em loop). */
 export const gallery: { columnA: VisualKey[]; columnB: VisualKey[] } = {
-  columnA: ["rosto", "margaAbito", "corpo", "margaCamicia"],
-  columnB: ["margaDivisa", "drenagem", "marga", "podologia"],
+  // Sem cartazes provisórios: só as fotos reais da Marga (10/12, pedido do Gustavo).
+  columnA: ["margaAbito", "margaDivisa", "margaCamicia", "margaDivisa"],
+  columnB: ["margaCamicia", "margaAbito", "margaDivisa", "margaAbito"],
 };
