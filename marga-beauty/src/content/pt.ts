@@ -74,9 +74,9 @@ export const pt: SiteContent = {
   specialties: {
     title: ["Nossas", "Especialidades"],
     items: [
-      { title: "Cera Brasileira", meta: "Depilação de rosto e corpo", image: "margaHero" },
-      { title: "Miracle Face", meta: "Massagem facial método Renata França", image: "margaCamicia" },
-      { title: "Drenagem Linfática", meta: "Manobras drenantes para corpo e pernas", image: "margaDivisa" },
+      { title: "Cera Brasileira", meta: "Depilação de rosto e corpo" },
+      { title: "Miracle Face", meta: "Massagem facial método Renata França" },
+      { title: "Drenagem Linfática", meta: "Manobras drenantes para corpo e pernas" },
       { title: "Mãos e Pés", meta: "Manicure, pedicure e cuidado das unhas" },
     ],
   },

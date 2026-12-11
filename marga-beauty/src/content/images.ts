@@ -8,8 +8,6 @@ export type VisualSpec = {
   src?: string;
   /** Foto recortada (fundo transparente) sobre o degradê da marca. */
   cutout?: boolean;
-  /** Foto de corpo inteiro: nos cartões largos, enquadra do quadril para cima. */
-  bust?: boolean;
   tone: "nude" | "bronze" | "petrol" | "tortora";
 };
 
@@ -18,8 +16,8 @@ export const visuals = {
   corpo: { tone: "bronze" },
   drenagem: { tone: "petrol" },
   podologia: { tone: "tortora" },
-  margaDivisa: { src: "/images/marga-divisa.webp", cutout: true, bust: true, tone: "tortora" },
-  margaCamicia: { src: "/images/marga-camicia.webp", cutout: true, bust: true, tone: "petrol" },
+  margaDivisa: { src: "/images/marga-divisa.webp", cutout: true, tone: "tortora" },
+  margaCamicia: { src: "/images/marga-camicia.webp", cutout: true, tone: "petrol" },
   margaAbito: { src: "/images/marga-abito.webp", cutout: true, tone: "nude" },
   /** Mesma foto da entrada do site (hero). */
   margaHero: { src: "/images/marga-hero.webp", cutout: true, tone: "nude" },
