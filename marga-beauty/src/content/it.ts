@@ -7,9 +7,9 @@ export const it = {
   htmlLang: "it",
 
   meta: {
-    title: "MARGA Brazilian Beauty — Cera brasiliana, viso, corpo, mani e piedi a Uboldo",
+    title: "MARGA Brazilian Beauty | Centro estetico a Uboldo (VA)",
     description:
-      "Centro estetico brasiliano a Uboldo (VA), per donna e uomo: epilazione con cera brasiliana, trattamenti viso, linfodrenaggio, Miracle Face, manicure e pedicure. Prenota online.",
+      "Centro estetico brasiliano a Uboldo (VA), per donna e uomo: cera brasiliana, linfodrenaggio Renata França, Miracle Face, mani e piedi. Prenota su WhatsApp.",
   },
 
   header: {
@@ -113,7 +113,7 @@ export const it = {
       },
       {
         title: "Prenota",
-        text: "Scegli giorno e orario online, oppure scrivici su WhatsApp per qualsiasi domanda.",
+        text: "Scrivici su WhatsApp il trattamento che desideri e fissiamo insieme giorno e ora.",
       },
       {
         title: "Il Tuo Momento",
@@ -146,9 +146,9 @@ export const it = {
           "È una tecnica brasiliana esclusiva, sviluppata da Renata França, caratterizzata da manualità specifiche, pressioni decise e un ritmo sostenuto.",
       },
       {
-        question: "Come funziona la prenotazione online?",
+        question: "Come si prenota un appuntamento?",
         answer:
-          "Scegli il servizio, vedi gli orari liberi e confermi in pochi passaggi. L'appuntamento entra direttamente nell'agenda di Marga.",
+          "Tocca «Prenota»: si apre WhatsApp con un messaggio già pronto. Scrivici il trattamento che desideri e fissiamo insieme giorno e ora. Puoi anche chiamarci al +39 352 280 2247.",
       },
       {
         question: "Posso spostare o disdire un appuntamento?",
