@@ -61,15 +61,46 @@ export const it = {
     ],
   },
 
-  /**
-   * Tecnologie estetiche avanzate: contenuti in arrivo. La sezione non è
-   * pubblicata (vedi `page.tsx`); completare qui quando i testi sono confermati.
-   */
+  /** Tecnologia Germaine de Capuccini (materiale inviato da Marga, 18/12). */
   technologies: {
-    title: ["Tecnologie", "Estetiche Avanzate"],
-    text: "",
-    cardAction: (title: string) => `Prenota: ${title}`,
-    cards: [] as { title: string; items: string[] }[],
+    title: ["Tecnologia", "di Ultima Generazione"],
+    brand: "Germaine de Capuccini Expert Lab",
+    label: "Hi Tech Devices",
+    devices: [
+      { name: "Expert Jet", image: "/images/tecnologia/expert-jet.webp", alt: "Expert Jet di Germaine de Capuccini" },
+      {
+        name: "Dermatech Smart Pro",
+        image: "/images/tecnologia/dermatech-smart-pro.webp",
+        alt: "Dermatech Smart Pro di Germaine de Capuccini",
+      },
+    ],
+    photos: [
+      { src: "/images/tecnologia/trattamento-manipoli.webp", alt: "Manipoli Germaine de Capuccini per trattamenti viso" },
+      { src: "/images/tecnologia/trattamento-viso-1.webp", alt: "Trattamento viso con tecnologia Germaine de Capuccini" },
+      { src: "/images/tecnologia/trattamento-viso-2.webp", alt: "Trattamento viso con manipolo Germaine de Capuccini" },
+      { src: "/images/tecnologia/trattamento-viso-3.webp", alt: "Trattamento viso con tecnologia Germaine de Capuccini" },
+    ],
+  },
+
+  brands: {
+    title: "I Marchi con cui Lavoriamo",
+    items: [
+      {
+        name: "Germaine de Capuccini",
+        logo: "/brand/marchi/germaine-de-capuccini.webp",
+        width: 751,
+        height: 193,
+        href: "https://www.instagram.com/germaine_ita/",
+      },
+      {
+        name: "Luxury Brasilian Wax",
+        logo: "/brand/marchi/luxury-brasilian-wax.webp",
+        width: 1247,
+        height: 359,
+        href: "https://www.instagram.com/luxury_brasilian_wax_it/",
+      },
+    ],
+    linkAria: (name: string) => `${name} su Instagram`,
   },
 
   specialties: {
@@ -171,7 +202,7 @@ export const it = {
     whatsappMessage: "Ciao Marga! Ho visto il sito e vorrei qualche informazione.",
     whatsappAria: (phone: string) => `Scrivi su WhatsApp: ${phone}`,
     mapsAria: (address: string) => `Apri in Google Maps: ${address}`,
-    tagline: "Centro specializzato nell'estetica avanzata, con macchinari e prodotti di ultima tecnologia",
+    tagline: "Centro specializzato nell'estetica avanzata, con macchinari e prodotti di ultima generazione",
     certified: "Certificata Germaine de Capuccini",
     credit: "Sito realizzato da Duoframe Studios",
     map: {

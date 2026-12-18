@@ -65,10 +65,44 @@ export const pt: SiteContent = {
   },
 
   technologies: {
-    title: ["Tecnologias", "Estéticas Avançadas"],
-    text: "",
-    cardAction: (title: string) => `Agendar: ${title}`,
-    cards: [],
+    title: ["Tecnologia", "de Última Geração"],
+    brand: "Germaine de Capuccini Expert Lab",
+    label: "Hi Tech Devices",
+    devices: [
+      { name: "Expert Jet", image: "/images/tecnologia/expert-jet.webp", alt: "Expert Jet da Germaine de Capuccini" },
+      {
+        name: "Dermatech Smart Pro",
+        image: "/images/tecnologia/dermatech-smart-pro.webp",
+        alt: "Dermatech Smart Pro da Germaine de Capuccini",
+      },
+    ],
+    photos: [
+      { src: "/images/tecnologia/trattamento-manipoli.webp", alt: "Ponteiras Germaine de Capuccini para tratamentos faciais" },
+      { src: "/images/tecnologia/trattamento-viso-1.webp", alt: "Tratamento facial com tecnologia Germaine de Capuccini" },
+      { src: "/images/tecnologia/trattamento-viso-2.webp", alt: "Tratamento facial com ponteira Germaine de Capuccini" },
+      { src: "/images/tecnologia/trattamento-viso-3.webp", alt: "Tratamento facial com tecnologia Germaine de Capuccini" },
+    ],
+  },
+
+  brands: {
+    title: "As Marcas com que Trabalhamos",
+    items: [
+      {
+        name: "Germaine de Capuccini",
+        logo: "/brand/marchi/germaine-de-capuccini.webp",
+        width: 751,
+        height: 193,
+        href: "https://www.instagram.com/germaine_ita/",
+      },
+      {
+        name: "Luxury Brasilian Wax",
+        logo: "/brand/marchi/luxury-brasilian-wax.webp",
+        width: 1247,
+        height: 359,
+        href: "https://www.instagram.com/luxury_brasilian_wax_it/",
+      },
+    ],
+    linkAria: (name: string) => `${name} no Instagram`,
   },
 
   specialties: {
@@ -156,7 +190,7 @@ export const pt: SiteContent = {
     whatsappMessage: "Olá, Marga! Vi o site e gostaria de mais informações.",
     whatsappAria: (phone: string) => `Conversar no WhatsApp: ${phone}`,
     mapsAria: (address: string) => `Ver no Google Maps: ${address}`,
-    tagline: "Centro especializado em estética avançada, com equipamentos e produtos de última tecnologia",
+    tagline: "Centro especializado em estética avançada, com equipamentos e produtos de última geração",
     certified: "Certificada Germaine de Capuccini",
     credit: "Site desenvolvido por Duoframe Studios",
     map: {
