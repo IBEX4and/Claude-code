@@ -749,165 +749,6 @@ button {
   will-change: transform;
 }
 
-/* ---------- Tecnologias (rolagem horizontal) ---------- */
-
-.tech {
-  position: relative;
-  width: 100vw;
-  height: 275vh;
-  background: var(--ink);
-}
-
-.tech__head {
-  position: relative;
-  flex-shrink: 0;
-  padding: calc(5 * var(--u)) var(--gutter) 0;
-}
-
-.tech__text {
-  max-width: calc(46 * var(--u));
-  margin-top: calc(1.2 * var(--u));
-  font-size: var(--fs-lead);
-}
-
-.tech__sticky {
-  position: sticky;
-  top: 0;
-  display: flex;
-  flex-direction: column;
-  width: 100vw;
-  height: 100vh;
-  overflow: hidden;
-}
-
-.tech__viewport {
-  position: relative;
-  display: flex;
-  flex: 1;
-  align-items: center;
-}
-
-.tech__row {
-  display: flex;
-  gap: calc(1.6 * var(--u));
-  padding: 0 var(--gutter);
-  will-change: transform;
-}
-
-.tech__card {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  flex-shrink: 0;
-  justify-content: space-between;
-  width: calc(24 * var(--u));
-  height: calc(27 * var(--u));
-  padding: calc(1.6 * var(--u));
-  overflow: hidden;
-  border: 1px solid rgba(246, 235, 229, 0.2);
-  border-radius: 0.5rem;
-  background: var(--surface);
-}
-
-.tech__fill {
-  position: absolute;
-  inset: 0;
-  background: var(--gradient);
-  -webkit-mask-image: radial-gradient(circle at center, #000 var(--reveal), transparent min(calc(var(--reveal) + 18%), 100%));
-  mask-image: radial-gradient(circle at center, #000 var(--reveal), transparent min(calc(var(--reveal) + 18%), 100%));
-}
-
-.tech__arrow {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  align-self: flex-end;
-  width: max(36px, calc(2.8 * var(--u)));
-  height: max(36px, calc(2.8 * var(--u)));
-  overflow: hidden;
-  border: 1px solid rgba(246, 235, 229, 0.3);
-  border-radius: 50%;
-  color: var(--avorio);
-  transition: background-color 0.3s ease-out, color 0.3s ease-out;
-}
-
-.tech__card.is-active .tech__arrow {
-  background: var(--avorio);
-  color: var(--ink);
-}
-
-.tech__arrow-icon {
-  display: flex;
-  transition: transform 0.3s ease-out;
-}
-
-.tech__arrow-icon--in {
-  position: absolute;
-  transform: translate(-150%, 150%);
-}
-
-.tech__card:hover .tech__arrow-icon:not(.tech__arrow-icon--in) {
-  transform: translate(150%, -150%);
-}
-
-.tech__card:hover .tech__arrow-icon--in {
-  transform: translate(0, 0);
-}
-
-.tech__content {
-  position: relative;
-}
-
-.tech__content h3 {
-  margin-bottom: calc(0.8 * var(--u));
-  font-size: calc(1.9 * var(--u));
-}
-
-.tech__content li {
-  display: flex;
-  align-items: center;
-  gap: calc(0.6 * var(--u));
-  font-size: var(--fs-body);
-}
-
-.tech__content li + li {
-  margin-top: calc(0.35 * var(--u));
-}
-
-.tech__bullet {
-  flex-shrink: 0;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--avorio);
-}
-
-.tech--static {
-  height: auto;
-}
-
-.tech--static .tech__sticky {
-  position: static;
-  height: auto;
-  padding-bottom: calc(6 * var(--u));
-}
-
-.tech--static .tech__row {
-  flex: 1;
-  width: 100%;
-  transform: none;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  padding-top: calc(5 * var(--u));
-}
-
-.tech--static .tech__card {
-  width: auto;
-  height: auto;
-  min-height: calc(20 * var(--u));
-}
-
 /* ---------- Especialidades (lista com imagem que acompanha a linha) ---------- */
 
 .specialties {
@@ -991,6 +832,193 @@ button {
   border-radius: 0.5rem;
 }
 
+
+/* ---------- Tecnologia (Germaine de Capuccini) ---------- */
+
+.techno {
+  position: relative;
+  width: 100vw;
+  padding: calc(7 * var(--u)) 0;
+  background: var(--ink);
+}
+
+.techno__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: calc(5 * var(--u));
+  padding: 0 var(--gutter);
+}
+
+.techno__brand {
+  margin: calc(2.2 * var(--u)) 0 calc(3 * var(--u));
+  font-size: var(--fs-lead);
+}
+
+.techno__label {
+  margin-top: calc(0.3 * var(--u));
+  font-size: var(--fs-small);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+}
+
+.techno__device {
+  padding: max(12px, calc(1.3 * var(--u))) 0;
+  font-size: max(16px, calc(1.45 * var(--u)));
+}
+
+.techno__divider {
+  width: 100%;
+  height: 1px;
+  background: rgba(246, 235, 229, 0.4);
+}
+
+.techno__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-flow: column;
+  grid-template-rows: repeat(2, calc(23 * var(--u)));
+  gap: calc(1 * var(--u));
+}
+
+.techno__cell {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  background: #e4e4e4;
+}
+
+.techno__cell img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.9s var(--ease);
+}
+
+.techno__cell--device img {
+  object-position: center 30%;
+}
+
+.techno__cell figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: calc(2.4 * var(--u)) calc(1 * var(--u)) calc(0.9 * var(--u));
+  font-size: var(--fs-small);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--avorio);
+  background: linear-gradient(to top, rgba(12, 32, 44, 0.85), rgba(12, 32, 44, 0));
+}
+
+@media (hover: hover) {
+  .techno__cell:hover img {
+    transform: scale(1.04);
+  }
+}
+
+/* ---------- Marchi ---------- */
+
+.brands {
+  position: relative;
+  width: 100vw;
+  padding: calc(7 * var(--u)) var(--gutter);
+  background: var(--ink);
+  text-align: center;
+}
+
+.brands__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: calc(4 * var(--u));
+  border-top: 1px solid rgba(246, 235, 229, 0.25);
+  border-bottom: 1px solid rgba(246, 235, 229, 0.25);
+}
+
+.brands__list li + li {
+  border-left: 1px solid rgba(246, 235, 229, 0.25);
+}
+
+.brands__list a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: calc(5 * var(--u)) calc(3 * var(--u));
+  opacity: 0.85;
+  transition: opacity 0.4s var(--ease);
+}
+
+.brands__list a:hover,
+.brands__list a:focus-visible {
+  opacity: 1;
+}
+
+.brands__list img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+}
+
+.brands__list li:first-child img {
+  width: calc(22 * var(--u));
+}
+
+.brands__list li:last-child img {
+  width: calc(26 * var(--u));
+}
+
+@media (max-width: 767px), (max-width: 1025px) and (max-aspect-ratio: 1/1) {
+  .techno {
+    padding: 16vw 0;
+  }
+
+  .techno__inner {
+    grid-template-columns: 1fr;
+    gap: 8vw;
+  }
+
+  .techno__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-flow: row;
+    grid-template-rows: none;
+    grid-auto-rows: 58vw;
+    gap: 2.4vw;
+  }
+
+  .techno__cell figcaption {
+    padding: 8vw 3vw 2.6vw;
+  }
+
+  .brands {
+    padding: 16vw var(--gutter);
+  }
+
+  .brands__list {
+    grid-template-columns: 1fr;
+    margin-top: 8vw;
+  }
+
+  .brands__list li + li {
+    border-left: 0;
+    border-top: 1px solid rgba(246, 235, 229, 0.25);
+  }
+
+  .brands__list a {
+    padding: 11vw 6vw;
+  }
+
+  .brands__list li:first-child img {
+    width: 56vw;
+  }
+
+  .brands__list li:last-child img {
+    width: 64vw;
+  }
+}
 
 /* ---------- Benefícios em 3D ---------- */
 
@@ -2264,49 +2292,6 @@ button {
     margin-top: 2.5vw;
   }
 
-  .tech__head {
-    width: 85%;
-    padding: 10vw 5vw 0;
-  }
-
-  .tech__text {
-    max-width: none;
-    margin-top: 5vw;
-    font-size: 2.5vw;
-  }
-
-  .tech__row {
-    gap: 2.5vw;
-    padding: 0 5vw;
-  }
-
-  .tech__card {
-    width: 55vw;
-    height: 65vw;
-    padding: 3vw;
-  }
-
-  .tech__arrow {
-    width: 7vw;
-    height: 7vw;
-  }
-
-  .tech__content h3 {
-    font-size: 4vw;
-  }
-
-  .tech__content li {
-    font-size: 2.3vw;
-  }
-
-  .tech__content li + li {
-    margin-top: 1vw;
-  }
-
-  .tech--static .tech__row {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
   .specialties__inner {
     padding: 0 5vw;
   }
@@ -2759,45 +2744,6 @@ button {
     margin-top: 4vw;
   }
 
-  .tech__head {
-    width: 100%;
-  }
-
-  .tech__text {
-    font-size: 4.5vw;
-  }
-
-  .tech__row {
-    gap: 6vw;
-  }
-
-  .tech__card {
-    width: 75vw;
-    height: 85vw;
-    padding: 5vw;
-  }
-
-  .tech__arrow {
-    width: 9vw;
-    height: 9vw;
-  }
-
-  .tech__content h3 {
-    font-size: 6.5vw;
-  }
-
-  .tech__content li {
-    font-size: 4vw;
-  }
-
-  .tech__content li + li {
-    margin-top: 1.8vw;
-  }
-
-  .tech--static .tech__row {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
   .specialties__row h3 {
     font-size: 5.5vw;
   }
@@ -3089,10 +3035,6 @@ button {
 
   .hero__gallery {
     display: none;
-  }
-
-  .tech {
-    height: auto;
   }
 
   .benefits {
