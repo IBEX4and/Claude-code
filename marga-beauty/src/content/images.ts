@@ -18,7 +18,6 @@ export const visuals = {
   podologia: { tone: "tortora" },
   margaDivisa: { src: "/images/marga-divisa.webp", cutout: true, tone: "tortora" },
   margaCamicia: { src: "/images/marga-camicia.webp", cutout: true, tone: "petrol" },
-  margaAbito: { src: "/images/marga-abito.webp", cutout: true, tone: "nude" },
   /** Mesma foto da entrada do site (hero). */
   margaHero: { src: "/images/marga-hero.webp", cutout: true, tone: "nude" },
 } satisfies Record<string, VisualSpec>;
@@ -30,6 +29,7 @@ export const hero = { src: "/images/marga-hero.webp", fallback: "/images/marga-h
 /** Mosaico que aparece atrás do hero quando ele encolhe (duas colunas em loop). */
 export const gallery: { columnA: VisualKey[]; columnB: VisualKey[] } = {
   // Sem cartazes provisórios: só as fotos reais da Marga (10/12, pedido do Gustavo).
-  columnA: ["margaAbito", "margaDivisa", "margaCamicia", "margaDivisa"],
-  columnB: ["margaCamicia", "margaAbito", "margaDivisa", "margaAbito"],
+  // Foto do vestido (marga-abito) removida do site em 25/12, pedido do Gustavo.
+  columnA: ["margaDivisa", "margaCamicia", "margaDivisa", "margaCamicia"],
+  columnB: ["margaCamicia", "margaDivisa", "margaCamicia", "margaDivisa"],
 };
