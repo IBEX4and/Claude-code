@@ -29,9 +29,24 @@ export const viewport: Viewport = {
   themeColor: "#0C202C",
 };
 
+// Google tag (gtag.js) do Google Ads — conta da Marga
+const GOOGLE_TAG_ID = "AW-18632642057";
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang={content.htmlLang} className={sans.variable}>
+      <head>
+        {/* Google tag (gtag.js) */}
+        <script async src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_TAG_ID}`} />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', '${GOOGLE_TAG_ID}');`,
+          }}
+        />
+      </head>
       <body>{children}</body>
     </html>
   );
