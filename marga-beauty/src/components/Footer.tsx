@@ -10,6 +10,7 @@ import { isCompactLayout, prefersReducedMotion } from "./Experience";
 import { InstagramIcon, WhatsAppIcon } from "./Icons";
 import { Logo } from "./Logo";
 import { MapEmbed } from "./MapEmbed";
+import { openCookiePreferences } from "./CookieBanner";
 import { RollButton } from "./RollButton";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -120,6 +121,9 @@ export function Footer() {
             <a href="/privacy" className="under-multi-parent">
               <span className="under-multi">{t.privacy}</span>
             </a>
+            <button type="button" className="footer__cookies under-multi-parent" onClick={openCookiePreferences}>
+              <span className="under-multi">{t.cookies}</span>
+            </button>
             <span className="footer__credit">{t.credit}</span>
           </div>
         </div>

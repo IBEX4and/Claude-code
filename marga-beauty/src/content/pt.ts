@@ -183,6 +183,7 @@ export const pt: SiteContent = {
     hoursTitle: "Horários",
     closed: "Fechado",
     privacy: "Política de privacidade",
+    cookies: "Preferências de cookies",
     vat: "P. IVA",
     rights: (year: number) => `Copyright © MARGA Brazilian Beauty ${year}`,
     instagram: "Instagram",
@@ -274,10 +275,17 @@ export const pt: SiteContent = {
     clientEventTitle: (service: string) => `${service} na MARGA Brazilian Beauty`,
   },
 
+  cookieBanner: {
+    text: "Usamos cookies do Google Ads para medir nossas campanhas de anúncios, só com o seu consentimento.",
+    more: "Política de privacidade",
+    accept: "Aceitar",
+    reject: "Recusar",
+  },
+
   privacy: {
     title: "Política de privacidade",
     back: "Voltar ao site",
-    updated: "Última atualização: outubro de 2026",
+    updated: "Última atualização: dezembro de 2026",
     // TODO: revisar com um profissional antes de publicar (GDPR / Garante Privacy).
     sections: [
       {
@@ -290,7 +298,7 @@ export const pt: SiteContent = {
         title: "Quais dados coletamos",
         body: [
           "Ao agendar pelo site, você informa nome, telefone, e-mail, o tratamento escolhido, a data e o horário e, se quiser, observações.",
-          "O site não usa cookies de publicidade nem de rastreamento.",
+          "Cookies de publicidade (Google Ads) só se você aceitar no banner de cookies: veja a seção «Cookies e Google Ads».",
         ],
       },
       {
@@ -315,6 +323,14 @@ export const pt: SiteContent = {
         title: "Mapa do Google",
         body: [
           "O mapa do rodapé só carrega se você clicar em «Mostrar o mapa». Nesse momento o seu navegador se conecta ao Google Maps, que pode coletar dados técnicos (como o endereço IP) e gravar cookies próprios conforme a política do Google.",
+        ],
+      },
+      {
+        title: "Cookies e Google Ads",
+        body: [
+          "O site usa a tag do Google (Google Ads) para medir o resultado das nossas campanhas de anúncios. Enquanto você não escolhe, e se recusar, a tag funciona em modo de consentimento negado: não grava cookies de publicidade e envia ao Google só sinais técnicos anônimos.",
+          "Se você clicar em «Aceitar», o Google pode gravar cookies para medir conversões e personalizar anúncios, conforme a política do Google (policies.google.com/privacy). Você pode mudar de ideia a qualquer momento pelo link «Preferências de cookies» no rodapé.",
+          "A sua escolha fica salva só no seu navegador (localStorage), sem cookies.",
         ],
       },
       {

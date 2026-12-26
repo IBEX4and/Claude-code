@@ -3481,3 +3481,89 @@ button {
     min-height: 16rem;
   }
 }
+
+/* ---------- Banner de cookies (GDPR / Google Ads) ---------- */
+.cookie-banner {
+  position: fixed;
+  z-index: 1000;
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  width: min(720px, calc(100vw - 32px));
+  display: flex;
+  align-items: center;
+  gap: 16px 24px;
+  padding: 16px 20px;
+  background: var(--surface);
+  color: var(--avorio);
+  border: 1px solid rgba(208, 169, 146, 0.35);
+  border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.cookie-banner__text {
+  margin: 0;
+  flex: 1;
+}
+
+.cookie-banner__link {
+  color: var(--nude);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.cookie-banner__actions {
+  display: flex;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.cookie-banner__btn {
+  font: inherit;
+  cursor: pointer;
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--nude);
+  background: transparent;
+  color: var(--avorio);
+  transition: background 0.3s var(--ease), color 0.3s var(--ease);
+}
+
+.cookie-banner__btn:hover {
+  background: rgba(246, 235, 229, 0.08);
+}
+
+.cookie-banner__btn--primary {
+  background: var(--avorio);
+  border-color: var(--avorio);
+  color: var(--ink);
+}
+
+.cookie-banner__btn--primary:hover {
+  background: var(--nude);
+  border-color: var(--nude);
+  color: var(--ink);
+}
+
+@media (max-width: 640px) {
+  .cookie-banner {
+    flex-direction: column;
+    align-items: stretch;
+    bottom: 12px;
+  }
+  .cookie-banner__actions .cookie-banner__btn {
+    flex: 1;
+  }
+}
+
+.footer__cookies {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}

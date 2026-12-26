@@ -4,6 +4,8 @@ import "lenis/dist/lenis.css";
 import "./globals.css";
 import { content } from "@/content";
 import { siteUrl } from "@/config/site";
+import { CookieBanner } from "@/components/CookieBanner";
+import { CONSENT_KEY } from "@/config/consent";
 
 const sans = Host_Grotesk({
   subsets: ["latin"],
@@ -32,6 +34,7 @@ export const viewport: Viewport = {
 // Google tag (gtag.js) do Google Ads — conta da Marga
 const GOOGLE_TAG_ID = "AW-18632642057";
 
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang={content.htmlLang} className={sans.variable}>
@@ -40,14 +43,21 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script async src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_TAG_ID}`} />
         <script
           dangerouslySetInnerHTML={{
+            // Consent Mode v2: tudo negado até a pessoa aceitar no banner (GDPR).
+            // Quem já aceitou antes (localStorage) volta com consentimento concedido.
             __html: `window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied', analytics_storage:'denied', wait_for_update: 500});
+try { if (localStorage.getItem('${CONSENT_KEY}') === 'granted') gtag('consent', 'update', {ad_storage:'granted', ad_user_data:'granted', ad_personalization:'granted', analytics_storage:'granted'}); } catch (e) {}
 gtag('js', new Date());
 gtag('config', '${GOOGLE_TAG_ID}');`,
           }}
         />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <CookieBanner />
+      </body>
     </html>
   );
 }
