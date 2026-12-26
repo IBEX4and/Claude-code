@@ -22,7 +22,7 @@ export const pt: SiteContent = {
   /** Cartazes provisórios (até chegarem as fotos de cada área). */
   visuals: {
     placeholder: "Foto provisória",
-    labels: { rosto: "Rosto", corpo: "Corpo", drenagem: "Drenagem Linfática", podologia: "Mãos e pés", margaDivisa: "Marga", margaCamicia: "Marga", margaAbito: "Marga", margaHero: "Marga" },
+    labels: { rosto: "Rosto", corpo: "Corpo", drenagem: "Drenagem Linfática", podologia: "Mãos e pés", margaDivisa: "Marga", margaCamicia: "Marga", margaHero: "Marga" },
   },
 
   hero: {

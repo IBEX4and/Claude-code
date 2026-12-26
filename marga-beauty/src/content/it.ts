@@ -19,7 +19,7 @@ export const it = {
 
   visuals: {
     placeholder: "Foto provvisoria",
-    labels: { rosto: "Viso", corpo: "Corpo", drenagem: "Linfodrenaggio", podologia: "Mani e piedi", margaDivisa: "Marga", margaCamicia: "Marga", margaAbito: "Marga", margaHero: "Marga" },
+    labels: { rosto: "Viso", corpo: "Corpo", drenagem: "Linfodrenaggio", podologia: "Mani e piedi", margaDivisa: "Marga", margaCamicia: "Marga", margaHero: "Marga" },
   },
 
   hero: {
