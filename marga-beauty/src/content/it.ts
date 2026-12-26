@@ -195,6 +195,7 @@ export const it = {
     hoursTitle: "Orari",
     closed: "Chiuso",
     privacy: "Informativa sulla privacy",
+    cookies: "Preferenze cookie",
     vat: "P. IVA",
     rights: (year: number) => `Copyright © MARGA Brazilian Beauty ${year}`,
     instagram: "Instagram",
@@ -286,10 +287,17 @@ export const it = {
     clientEventTitle: (service: string) => `${service} da MARGA Brazilian Beauty`,
   },
 
+  cookieBanner: {
+    text: "Usiamo cookie di Google Ads per misurare le nostre campagne pubblicitarie, solo con il tuo consenso.",
+    more: "Informativa sulla privacy",
+    accept: "Accetta",
+    reject: "Rifiuta",
+  },
+
   privacy: {
     title: "Informativa sulla privacy",
     back: "Torna al sito",
-    updated: "Ultimo aggiornamento: ottobre 2026",
+    updated: "Ultimo aggiornamento: dicembre 2026",
     // TODO: far rivedere da un professionista prima della pubblicazione (GDPR / Garante Privacy).
     sections: [
       {
@@ -302,7 +310,7 @@ export const it = {
         title: "Quali dati raccogliamo",
         body: [
           "Quando prenoti dal sito ci comunichi nome, telefono, e-mail, il trattamento scelto, la data e l'orario e, se lo desideri, delle note.",
-          "Il sito non utilizza cookie pubblicitari né di profilazione.",
+          "Cookie pubblicitari (Google Ads) solo se li accetti nel banner dei cookie: vedi la sezione «Cookie e Google Ads».",
         ],
       },
       {
@@ -327,6 +335,14 @@ export const it = {
         title: "Mappa di Google",
         body: [
           "La mappa nel piè di pagina viene caricata solo se clicchi su «Mostra la mappa». In quel momento il tuo browser si collega a Google Maps, che può raccogliere dati tecnici (come l'indirizzo IP) e impostare i propri cookie secondo l'informativa di Google.",
+        ],
+      },
+      {
+        title: "Cookie e Google Ads",
+        body: [
+          "Il sito usa il tag di Google (Google Ads) per misurare l'efficacia delle nostre campagne pubblicitarie. Finché non scegli, e se rifiuti, il tag funziona in modalità di consenso negato: non imposta cookie pubblicitari e invia a Google solo segnali tecnici anonimi.",
+          "Se clicchi «Accetta», Google può impostare cookie per misurare le conversioni e personalizzare gli annunci, secondo l'informativa di Google (policies.google.com/privacy). Puoi cambiare idea in qualsiasi momento dal link «Preferenze cookie» nel piè di pagina.",
+          "La tua scelta viene salvata solo nel tuo browser (localStorage), senza cookie.",
         ],
       },
       {
