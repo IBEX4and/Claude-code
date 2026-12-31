@@ -5,6 +5,7 @@ import "./globals.css";
 import { content } from "@/content";
 import { siteUrl } from "@/config/site";
 import { CookieBanner } from "@/components/CookieBanner";
+import { WhatsappConversion } from "@/components/WhatsappConversion";
 import { CONSENT_KEY } from "@/config/consent";
 
 const sans = Host_Grotesk({
@@ -57,6 +58,7 @@ gtag('config', '${GOOGLE_TAG_ID}');`,
       <body>
         {children}
         <CookieBanner />
+        <WhatsappConversion />
       </body>
     </html>
   );
